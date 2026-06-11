@@ -2,8 +2,8 @@
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:decision="http://www.bonitasoft.org/ns/bpm/process/decision" xmlns:expression="http://www.bonitasoft.org/ns/bpm/expression" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:process="http://www.bonitasoft.org/ns/bpm/process">
   <process:MainProcess xmi:id="_PSMSMGAeEfGIg_hsydEXQA" name="MantenimientoEquiposBiomedicos" bonitaModelVersion="8">
     <elements xmi:type="process:Pool" xmi:id="_PSMSMWAeEfGIg_hsydEXQA" name="Pool">
-      <elements xmi:type="process:Lane" xmi:id="_PSMSMmAeEfGIg_hsydEXQA" name="Personal " actor="_PSMSS2AeEfGIg_hsydEXQA">
-        <elements xmi:type="process:StartEvent" xmi:id="_PSMSM2AeEfGIg_hsydEXQA" name="InicioMantenimiento" outgoing="_PSMSSGAeEfGIg_hsydEXQA">
+      <elements xmi:type="process:Lane" xmi:id="_PSMSMmAeEfGIg_hsydEXQA" name="Personal " actor="_GjBW0GWpEfGiUPkciPQe7Q">
+        <elements xmi:type="process:StartEvent" xmi:id="_PSMSM2AeEfGIg_hsydEXQA" name="Equipo defecutuoso" outgoing="_PSMSSGAeEfGIg_hsydEXQA">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_PSMSNGAeEfGIg_hsydEXQA" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_PSMSNWAeEfGIg_hsydEXQA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_PSMSNmAeEfGIg_hsydEXQA" name="" content="" returnTypeFixed="true"/>
@@ -18,12 +18,12 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_PSMSPmAeEfGIg_hsydEXQA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_PSMSP2AeEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_PSMSQGAeEfGIg_hsydEXQA">
-            <targetForm xmi:type="expression:Expression" xmi:id="_PSMSQWAeEfGIg_hsydEXQA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_qR_KIGWoEfGiUPkciPQe7Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_PSMSQmAeEfGIg_hsydEXQA"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_PSMSQ2AeEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
         </elements>
-        <elements xmi:type="process:EndEvent" xmi:id="_zINTQGAeEfGIg_hsydEXQA" name="Finalizacion" incoming="_-g4bsGAeEfGIg_hsydEXQA">
+        <elements xmi:type="process:EndEvent" xmi:id="_zINTQGAeEfGIg_hsydEXQA" name="No es necesario reparacion" incoming="_-g4bsGAeEfGIg_hsydEXQA">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_zINTQmAeEfGIg_hsydEXQA" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_zINTQWAeEfGIg_hsydEXQA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_zINTQ2AeEfGIg_hsydEXQA" name="" content="" returnTypeFixed="true"/>
@@ -45,7 +45,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_esoxiGAfEfGIg_hsydEXQA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_esoxh2AfEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_12awimAfEfGIg_hsydEXQA">
-            <targetForm xmi:type="expression:Expression" xmi:id="_12awi2AfEfGIg_hsydEXQA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_qR_KIWWoEfGiUPkciPQe7Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_12awiWAfEfGIg_hsydEXQA"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_12awjGAfEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -75,7 +75,7 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_DYA32GAhEfGIg_hsydEXQA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_DYA312AhEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_F8fmyWAhEfGIg_hsydEXQA">
-            <targetForm xmi:type="expression:Expression" xmi:id="_F8fmymAhEfGIg_hsydEXQA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_qR_KImWoEfGiUPkciPQe7Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_F8fmyGAhEfGIg_hsydEXQA"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_F8fmy2AhEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -100,14 +100,14 @@
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_pS2a6GAiEfGIg_hsydEXQA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_pS2a52AiEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
           <formMapping xmi:type="process:FormMapping" xmi:id="_ulO6imAiEfGIg_hsydEXQA">
-            <targetForm xmi:type="expression:Expression" xmi:id="_ulO6i2AiEfGIg_hsydEXQA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_qR_KI2WoEfGiUPkciPQe7Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_ulO6iWAiEfGIg_hsydEXQA"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_ulO6jGAiEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
         </elements>
       </elements>
       <elements xmi:type="process:Lane" xmi:id="_nMoSEGAeEfGIg_hsydEXQA" name="Ofi. Economia" actor="_iqEZwGToEfG4J5BWV--G0A">
-        <elements xmi:type="process:Task" xmi:id="_cPS6cGAhEfGIg_hsydEXQA" name="Estimacion de precios" outgoing="_-cC3qGAhEfGIg_hsydEXQA" incoming="_s3hQ8GAhEfGIg_hsydEXQA _XSNf-GAiEfGIg_hsydEXQA" actor="_iqEZwGToEfG4J5BWV--G0A" overrideActorsOfTheLane="false">
+        <elements xmi:type="process:Task" xmi:id="_cPS6cGAhEfGIg_hsydEXQA" name="Estimacion de precios" outgoing="_-cC3qGAhEfGIg_hsydEXQA" incoming="_s3hQ8GAhEfGIg_hsydEXQA _XSNf-GAiEfGIg_hsydEXQA _bAkOgGWoEfGiUPkciPQe7Q" actor="_iqEZwGToEfG4J5BWV--G0A" overrideActorsOfTheLane="false">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="_cPS6cmAhEfGIg_hsydEXQA" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="_cPS6cWAhEfGIg_hsydEXQA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="_cPS6c2AhEfGIg_hsydEXQA" name="" content="" returnTypeFixed="true"/>
@@ -116,11 +116,11 @@
           <cardinalityExpression xmi:type="expression:Expression" xmi:id="_cPS6dmAhEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
           <iteratorExpression xmi:type="expression:Expression" xmi:id="_cPS6eGAhEfGIg_hsydEXQA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
           <completionCondition xmi:type="expression:Expression" xmi:id="_cPS6d2AhEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
-          <BoundaryIntermediateEvents xmi:type="process:NonInterruptingBoundaryTimerEvent" xmi:id="_V19YoGTpEfG4J5BWV--G0A" name="Considerarlo en el siguiente presupuesto">
+          <BoundaryIntermediateEvents xmi:type="process:NonInterruptingBoundaryTimerEvent" xmi:id="_V19YoGTpEfG4J5BWV--G0A" name="Considerarlo en el siguiente presupuesto" outgoing="_bAkOgGWoEfGiUPkciPQe7Q">
             <condition xmi:type="expression:Expression" xmi:id="_W2RmIGTpEfG4J5BWV--G0A" name="90 días: 00:00:00" content="7776000000L" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Long"/>
           </BoundaryIntermediateEvents>
           <formMapping xmi:type="process:FormMapping" xmi:id="_cPS6emAhEfGIg_hsydEXQA">
-            <targetForm xmi:type="expression:Expression" xmi:id="_cPS6e2AhEfGIg_hsydEXQA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+            <targetForm xmi:type="expression:Expression" xmi:id="_qR_KJGWoEfGiUPkciPQe7Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
           </formMapping>
           <contract xmi:type="process:Contract" xmi:id="_cPS6eWAhEfGIg_hsydEXQA"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="_cPS6fGAhEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
@@ -142,7 +142,7 @@
         </elements>
       </elements>
       <formMapping xmi:type="process:FormMapping" xmi:id="_PSMSRGAeEfGIg_hsydEXQA">
-        <targetForm xmi:type="expression:Expression" xmi:id="_PSMSRWAeEfGIg_hsydEXQA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+        <targetForm xmi:type="expression:Expression" xmi:id="_qR_KJWWoEfGiUPkciPQe7Q" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
       </formMapping>
       <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_PSMSRmAeEfGIg_hsydEXQA">
         <targetForm xmi:type="expression:Expression" xmi:id="_PSMSR2AeEfGIg_hsydEXQA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
@@ -181,7 +181,7 @@
       </connections>
       <connections xmi:type="process:SequenceFlow" xmi:id="_-cC3qGAhEfGIg_hsydEXQA" target="_5dI4MGAiEfGIg_hsydEXQA" source="_cPS6cGAhEfGIg_hsydEXQA">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_-cC3qWAhEfGIg_hsydEXQA"/>
-        <condition xmi:type="expression:Expression" xmi:id="_-cC3qmAhEfGIg_hsydEXQA" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+        <condition xmi:type="expression:Expression" xmi:id="_-cC3qmAhEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
       <connections xmi:type="process:SequenceFlow" xmi:id="_EK-waGAiEfGIg_hsydEXQA" target="_EK-wYGAiEfGIg_hsydEXQA" source="_F8eYoGAhEfGIg_hsydEXQA">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_EK-waWAiEfGIg_hsydEXQA"/>
@@ -203,10 +203,13 @@
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="_pS4QEGAiEfGIg_hsydEXQA"/>
         <condition xmi:type="expression:Expression" xmi:id="_pS4QEWAiEfGIg_hsydEXQA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
-      <actors xmi:type="process:Actor" xmi:id="_PSMSS2AeEfGIg_hsydEXQA" documentation="Este es un ejemplo de actor que está mapeado a cualquier usuario de la organización ACME" name="Employee actor" initiator="true"/>
-      <actors xmi:type="process:Actor" xmi:id="_CgqCwGTnEfG4J5BWV--G0A" documentation="default&#xD;&#xA;" name="Actor"/>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_bAkOgGWoEfGiUPkciPQe7Q" target="_cPS6cGAhEfGIg_hsydEXQA" source="_V19YoGTpEfG4J5BWV--G0A">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_bAt_gGWoEfGiUPkciPQe7Q"/>
+        <condition xmi:type="expression:Expression" xmi:id="_bAt_gWWoEfGiUPkciPQe7Q" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
       <actors xmi:type="process:Actor" xmi:id="_Fzo2cGTnEfG4J5BWV--G0A" name="OperadorMantenimiento"/>
       <actors xmi:type="process:Actor" xmi:id="_iqEZwGToEfG4J5BWV--G0A" documentation="Admistradores de finanzas&#xD;&#xA;" name="AdministradorFinanzas"/>
+      <actors xmi:type="process:Actor" xmi:id="_GjBW0GWpEfGiUPkciPQe7Q" name="OperadorEquipos"/>
       <contract xmi:type="process:Contract" xmi:id="_PSMSTGAeEfGIg_hsydEXQA"/>
       <searchIndexes xmi:type="process:SearchIndex" xmi:id="_PSMSTWAeEfGIg_hsydEXQA">
         <name xmi:type="expression:Expression" xmi:id="_PSMSTmAeEfGIg_hsydEXQA" content="" returnTypeFixed="true"/>
@@ -455,7 +458,15 @@
         <layoutConstraint xmi:type="notation:Location" xmi:id="_pS4QFmAiEfGIg_hsydEXQA" y="-10"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_pS4QE2AiEfGIg_hsydEXQA" fontName="Segoe UI"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pS4QFGAiEfGIg_hsydEXQA" points="[-50, 0, 166, 192]$[-122, 0, 94, 192]$[-122, -121, 94, 71]$[-188, -121, 28, 71]$[-188, -167, 28, 25]"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pS4QFGAiEfGIg_hsydEXQA" points="[-61, -1, 166, 196]$[-229, -1, -2, 196]$[-229, -172, -2, 25]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_bA4XkGWoEfGiUPkciPQe7Q" type="4001" element="_bAkOgGWoEfGiUPkciPQe7Q" source="_V1-mwGTpEfG4J5BWV--G0A" target="_cPS6fWAhEfGIg_hsydEXQA" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_bA4Xk2WoEfGiUPkciPQe7Q" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_bA4XlGWoEfGiUPkciPQe7Q" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_bA4XkWWoEfGiUPkciPQe7Q" fontName="Segoe UI"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_bA4XkmWoEfGiUPkciPQe7Q" points="[1, 13, -58, 50]$[1, 52, -58, 89]$[25, 52, -34, 89]$[25, -4, -34, 33]"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bA-eMGWoEfGiUPkciPQe7Q" id="(0.7583333333333333,0.45)"/>
     </edges>
   </notation:Diagram>
 </xmi:XMI>
